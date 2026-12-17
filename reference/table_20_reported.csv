@@ -1,0 +1,6 @@
+Baseline model,Resolution,Augmentation,Optimizer,Epochs,Learning rate,Weight decay,Batch size
+FAT-Net,224 × 224,"Flipping, rotation",AdamW,300,0.0001,1 x 10-2,16
+TMU-Net,224 × 224,"Flipping, rotation",AdamW,300,0.0001,1 x 10-2,16
+Swin-UNet,224 × 224,"Flipping, rotation",AdamW,300,0.0001,1 x 10-2,16
+HiFormer-B,224 × 224,"Flipping, rotation",AdamW,300,0.0001,1 x 10-2,16
+AD-LA Former,224 × 224,"Flipping, rotation",AdamW,300,0.0001,1 x 10-2,16

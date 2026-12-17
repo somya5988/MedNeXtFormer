@@ -1,0 +1,7 @@
+{
+  "FAT-Net": "local_baselines.fatnet:build",
+  "TMU-Net": "local_baselines.tmunet:build",
+  "Swin-Unet": "local_baselines.swin_unet:build",
+  "HiFormer-B": "local_baselines.hiformer:build",
+  "AD-LA Former": "local_baselines.adla:build"
+}

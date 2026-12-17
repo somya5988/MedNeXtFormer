@@ -1,0 +1,34 @@
+size: 224
+seed: 42
+seeds: [42, 123, 2024]
+epochs: 300
+ssl_epochs: 300
+batch_size: 16
+ssl_batch_size: 32
+lr: 0.0001
+min_lr: 1.0e-16
+weight_decay: 0.01
+patience: 15
+amp: true
+workers: 4
+mask_patch: 16
+mask_ratio: 0.75
+threshold: 0.5
+boundary_tolerance: 2
+mgl_strength: 0.1
+mgl: true
+ssl: true
+swin: true
+mfsa: true
+attention: taa
+conv_dims: [48, 96, 192, 384]
+conv_depths: [3, 3, 9, 3]
+swin_depths: [2, 2, 18, 2]
+swin_heads: [3, 6, 12, 24]
+window: 7
+fusion_dims: [48, 96, 192, 384]
+taa_hidden: 64
+topk_ratio: 0.75
+rotation: 15
+brightness: 0.0
+contrast: 0.0

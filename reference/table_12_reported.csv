@@ -1,0 +1,7 @@
+ISIC-2017 dataset,ISIC-2017 dataset,ISIC-2017 dataset,ISIC-2017 dataset,ISIC-2017 dataset
+Module,HD95,FLOPs (G),Inference time (ms),Peak training memory (GB)
+Full model without SSL,2.97,6.81,15.80,16.20
+Full model with SSL,2.70,6.81,15.80,16.20
+ISIC-2018 dataset,ISIC-2018 dataset,ISIC-2018 dataset,ISIC-2018 dataset,ISIC-2018 dataset
+Full model without SSL,2.73,6.81,16.40,15.00
+Full model with SSL,2.48,6.81,16.40,15.00

@@ -1,0 +1,15 @@
+Model,Mean DSC (%),Mean difference (%),t (df),"p, t-test (Holm)","p, Wilcoxon (Holm)"
+ISIC-2017 (600 test images),ISIC-2017 (600 test images),ISIC-2017 (600 test images),ISIC-2017 (600 test images),ISIC-2017 (600 test images),ISIC-2017 (600 test images)
+Proposed model,97.40,—,—,—,—
+FAT-Net,94.80,2.60,16.67 (599),1.5 × 10⁻⁵¹,1.9 × 10⁻⁴⁶
+TMU-Net,94.22,3.18,19.63 (599),2.6 × 10⁻⁶⁶,1.0 × 10⁻⁵⁹
+Swin-Unet,91.94,5.46,29.03 (599),7.2 × 10⁻¹¹⁶,2.6 × 10⁻¹⁰⁴
+HiFormer-B,90.33,7.07,33.94 (599),4.9 × 10⁻¹⁴¹,6.0 × 10⁻¹²⁷
+AD-LA Former,88.86,8.54,37.51 (599),1.2 × 10⁻¹⁵⁸,8.7 × 10⁻¹⁴³
+"ISIC-2018 (1,000 test images)","ISIC-2018 (1,000 test images)","ISIC-2018 (1,000 test images)","ISIC-2018 (1,000 test images)","ISIC-2018 (1,000 test images)","ISIC-2018 (1,000 test images)"
+Proposed model,98.55,—,—,—,—
+FAT-Net,96.00,2.55,20.79 (999),4.7 × 10⁻⁸⁰,4.0 × 10⁻⁷²
+TMU-Net,95.32,3.23,25.19 (999),1.7 × 10⁻¹⁰⁸,1.1 × 10⁻⁹⁷
+Swin-Unet,93.75,4.80,33.79 (999),4.8 × 10⁻¹⁶⁷,2.3 × 10⁻¹⁵⁰
+HiFormer-B,92.23,6.32,40.36 (999),2.0 × 10⁻²¹¹,2.7 × 10⁻¹⁹⁰
+AD-LA Former,90.07,8.48,47.48 (999),1.1 × 10⁻²⁵⁷,6.6 × 10⁻²³²

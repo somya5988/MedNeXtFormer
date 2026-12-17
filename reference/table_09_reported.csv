@@ -1,0 +1,7 @@
+Model,DSC (%),IoU (%),HD95
+FAT-Net,96.50,93.41,6.50
+TMU-Net,95.80,92.11,7.20
+Swin-Unet,94.30,89.34,8.40
+HiFormer-B,92.70,86.56,9.50
+AD-LA Former,90.60,83.30,10.60
+Proposed,98.60,97.42,2.40

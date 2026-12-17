@@ -1,0 +1,11 @@
+Dataset,Figure,Image ID,DSC (%),IoU (%),HD95,Lesion area (%),Main error
+ISIC-2017,13 (a),ISIC_0015251,66.75,50.09,13.34,0.79,Significant over-segmentation
+ISIC-2017,13 (b),ISIC_0014160,84.76,73.55,16.28,5.88,Over-segmentation
+ISIC-2017,13 (c),ISIC_0012178,89.20,80.51,20.25,7.39,Under-segmentation along irregular boundaries
+ISIC-2017,13 (d),ISIC_0012705,90.43,82.53,8.00,1.45,Mixed boundary errors
+ISIC-2017,13 (e),ISIC_0016042,91.26,83.92,7.21,2.58,Minor under-segmentation
+ISIC-2018,14 (a),ISIC_0036128,76.30,61.68,47.16,2.92,Significant under-segmentation
+ISIC-2018,14 (b),ISIC_0036189,82.07,69.59,24.19,0.75,Missed peripheral lesion regions
+ISIC-2018,14 (c),ISIC_0036067,82.36,70.01,28.32,7.12,"Mixed boundary errors, predominantly under-segmentation"
+ISIC-2018,14 (d),ISIC_0036196,83.67,71.92,20.11,5.30,Under-segmentation
+ISIC-2018,14 (e),ISIC_0021494,86.12,75.62,26.19,9.82,Under-segmentation along irregular boundaries

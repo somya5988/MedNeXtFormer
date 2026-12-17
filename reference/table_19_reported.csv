@@ -1,0 +1,6 @@
+Models & reference,Dataset,Performance
+MHorUNet [28],"ISIC2017, ISIC-2018","DSC-91.32, DSC-90.28"
+PGM-UNet [29],ISIC-2017 & ISIC-2018 dataset,DSC-85.59 and DSC-89.48
+AC-MambaSeg [30],ISIC-2017 & ISIC-2018 dataset,DSC-84.78 & DSC-88.28
+U-KAN [31],ISIC-2017 & ISIC-2018 dataset,DSC-83.57 & DSC-88.02
+Proposed,ISIC-2017 and ISIC-2018,"DSC-97.40, IoU-95.18 and DSC-98.55, IoU-97.41"

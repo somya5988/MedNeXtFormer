@@ -1,0 +1,23 @@
+Modules,DSC (%),IoU (%)
+ISIC 2017,ISIC 2017,ISIC 2017
+baseline decoder + ConvNeXt V2,90.20,83.10
+ConvNeXt V2 + decoder + Swin V2,91.58,85.30
+ConvNeXt V2 + Swin V2 without MFSA,92.76,87.20
+ConvNeXt V2 + Swin V2 + MFSA,94.05,89.50
+Complete model without TAA,95.65,92.30
+Complete model with SE attention,96.15,92.70
+Complete model with CBAM attention,96.40,93.19
+complete model without SSL,95.89,92.80
+complete model without MGL,96.38,93.60
+Proposed model,97.80,95.83
+ISIC 2018,ISIC 2018,ISIC 2018
+baseline decoder + ConvNeXt V2,90.67,83.80
+ConvNeXt V2 + decoder + Swin V2,91.95,86.00
+ConvNeXt V2 + Swin V2 without MFSA,92.89,87.60
+ConvNeXt V2 + Swin V2 + MFSA,94.30,90.00
+complete model without TAA,95.91,92.60
+Complete model with SE attention,96.41,93.22
+Complete model with CBAM attention,96.66,93.72
+Complete model without SSL,95.94,93.00
+Complete model without MGL,96.39,93.80
+Proposed model,98.60,97.42
